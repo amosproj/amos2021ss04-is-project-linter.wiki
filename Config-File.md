@@ -32,62 +32,31 @@ Jedes Check Objekt hat folgende Parameter:
     "scheduler": "0 0 * * *"
   },
   "checks": {
-    "file_checks": [
-      {
-        "name": "checkReadmeExistence",
-        "enabled": true,
-        "severity": "HIGH"
-      },
-      {
-        "name": "checkContributingExistence",
-        "enabled": true,
-        "severity": "MEDIUM"
-      },
-      {
-        "name": "checkMaintainersExistence",
-        "enabled": true,
-        "severity": "MEDIUM"
-      }
-    ],
-    "settings_checks": [
-      {
-        "name": "hasMergeRequestEnabled",
-        "enabled": true,
-        "severity": "LOW"
-      },
-      {
-        "name": "hasIssuesEnabled",
-        "enabled": true,
-        "severity": "MEDIUM"
-      },
-      {
-        "name": "isPublic",
-        "enabled": true,
-        "severity": "HIGH"
-      },
-      {
-        "name": "gitlabPagesEnabled",
-        "enabled": true,
-        "severity": "MEDIUM"
-      },
-      {
-        "name": "hasForkingEnabled",
-        "enabled": true,
-        "severity": "MEDIUM"
-      }
-    ],
-    "roles_checks": [
-      {
-        "name": "guestRoleEnabled",
-        "enabled": true,
-        "severity": "LOW"
-      },
-      {
-        "name": "developerRoleEnabled",
-        "enabled": true,
-        "severity": "LOW"
-      }
-    ]
+    "checkReadmeExistence": {
+      "category": "file_checks",
+      "enabled": true,
+      "severity": "HIGH",
+      "description": "Überprüft ob eine README datei existiert.",
+      "message": "Keine README datei gefunden!",
+      "fix": "Legen Sie eine README datei in der Projektwurzel an."
+    },
+    "hasForkingEnabled": {
+      "category": "settings_checks",
+      "enabled": true,
+      "severity": "MEDIUM",
+      "description": "Überprüft ob Forks erlaubt sind.",
+      "message": "Das Repository erlaubt keine Forks!",
+      "fix": "Ändern Sie die Einstellungen des Repositories um Forks zu erlauben."
+    },
+    "hasAvatar": {
+      "category": "settings_checks",
+      "enabled": true,
+      "severity": "NOT_SPECIFIED",
+      "description": "Überprüft ob das Repository ein Avatar (Bild) hat.",
+      "message": "Das Repository hat keinen Avatar!",
+      "fix": "Fügen Sie einen Avatar hinzu."
+    }
   }
 }
+
 ```
