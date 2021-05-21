@@ -1,6 +1,12 @@
+## Abhängigkeiten
+Docker, Docker-Compose
+- Windows: Installieren Sie am besten [Docker Desktop](https://docs.docker.com/docker-for-windows/install/) (beinhaltet docker und docker-compose) 
+- Linux: Hier müssen Sie docker und docker-compose seperat installieren. Folgen Sie den jeweiligen Anweisungen für ihre Distribution: [Docker](https://docs.docker.com/engine/install/), [Docker-Compose](https://docs.docker.com/compose/install/).
+
+
 ## Docker Images
 Überlicherweise werden die Docker Images automatisch von unserem [DockerHub](https://hub.docker.com/u/amoslinter/) gepullt.
-Wollen sie jedoch selbst bauen, schauen Sie sich folgende Anleitungen an:
+Wollen Sie jedoch selbst bauen, schauen Sie sich folgende Anleitungen an:
 * [Für das FrontEnd Image](https://github.com/amosproj/amos-ss2021-is-project-linter/blob/main/angular-frontend/README.md)
 * [Für das BackEnd Image](https://github.com/amosproj/amos-ss2021-is-project-linter/blob/main/server/README.md)
 
