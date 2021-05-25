@@ -38,7 +38,8 @@ Jedes Check Objekt hat folgende Parameter:
       "severity": "HIGH",
       "description": "Überprüft ob eine README datei existiert.",
       "message": "Keine README datei gefunden!",
-      "fix": "Legen Sie eine README datei in der Projektwurzel an."
+      "fix": "Legen Sie eine README datei in der Projektwurzel an.",
+      "tag": "Benutzerfreundlichkeit"
     },
     "hasForkingEnabled": {
       "category": "settings_checks",
@@ -46,7 +47,8 @@ Jedes Check Objekt hat folgende Parameter:
       "severity": "MEDIUM",
       "description": "Überprüft ob Forks erlaubt sind.",
       "message": "Das Repository erlaubt keine Forks!",
-      "fix": "Ändern Sie die Einstellungen des Repositories um Forks zu erlauben."
+      "fix": "Ändern Sie die Einstellungen des Repositories um Forks zu erlauben.",
+      "tag": "Entwicklerfreundlichkeit"
     },
     "hasAvatar": {
       "category": "settings_checks",
@@ -54,7 +56,8 @@ Jedes Check Objekt hat folgende Parameter:
       "severity": "NOT_SPECIFIED",
       "description": "Überprüft ob das Repository ein Avatar (Bild) hat.",
       "message": "Das Repository hat keinen Avatar!",
-      "fix": "Fügen Sie einen Avatar hinzu."
+      "fix": "Fügen Sie einen Avatar hinzu.",
+      "tag": "Benutzerfreundlichkeit"
     }
   }
 }
