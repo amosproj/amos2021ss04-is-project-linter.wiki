@@ -1,7 +1,7 @@
 **Einstellungsdatei**. Befindet sich momentan in `server/src/main/resources/checks.json`
 
 ## Settings
-* `scheduler`: Linux CRON Ausdruck der angibt wie oft er scheduler ausgeführt werden soll.,
+* `scheduler`: CRON Ausdruck, der angibt, wie oft der scheduler ausgeführt werden soll. Format: `sec min h mon jahr wochentag`
 * `gitLabHost`: Base Url der GitLab Instanz (z.B "https://gitlab.com")
 
 ## Checks
