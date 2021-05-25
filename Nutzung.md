@@ -1,7 +1,7 @@
 Willkommen bei Inner-Source Project Linter!
 
 ## Startseite
-Auf der Startseite werden alle analysierten Repositories angezeigt. In der oberen Suchleisten kann man ein bestimmtes Repository suchen. Unter der Tableiste kann man ein bestimmtes Repository auswählen.  
+Auf der Startseite werden alle analysierten Repositories angezeigt. In der oberen Suchleisten kann man ein bestimmtes Repository suchen und unter der Tableiste kann man ein bestimmtes Repository auswählen.  
 ![](./Current_state_dashboard.PNG)
 ## Ergebnisse ansehen
 Wenn man eins auswählt öffnet sich ein Dialog:  
