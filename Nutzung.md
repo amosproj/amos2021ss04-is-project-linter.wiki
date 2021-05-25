@@ -1,13 +1,13 @@
 Willkommen bei Inner-Source Project Linter!
 
 ## Startseite
-Auf der Startseite werden alle analysierten Repositories angezeigt. In der oberen Suchleisten kann man ein bestimmtes Repository suchen und unter der Tableiste kann man ein bestimmtes Repository auswählen.  
+Auf der Startseite werden alle analysierten Repositories angezeigt. In der oberen Suchleisten kann man nach Repository suchen und diese werden unterhalb der Tableiste angezeigt.  
 ![](./Current_state_dashboard.PNG)
 ## Ergebnisse ansehen
-Wenn man eins auswählt öffnet sich ein Dialog:  
+Wenn man auf den Knopf "Details" eines bestimmten Repository klickt, öffnet sich ein Dialog auf dem folgende Informationen angezeigt werden:
 ![](./Current_state_dialog.PNG)
-Zur linken hat man die einzelnen Checks die nach den Tags sortiert sind. Zusätzlich dazu gibt es eine kurze Beschreibung des Checks und wie man, falls er nicht richtig war, ihn beheben könnte.  
-Auf der rechten Seite erkennt man Doughnutcharts die schnell erkenntlich die gesamten Checkergebnisse repäsentieren oder die Checkergebnisse der jeweiligen Kategorie.
+Zur linken hat man die einzelnen Checks die nach den Tags sortiert sind, dafür muss man den entsprechenden Tag anklicken. Zusätzlich dazu gibt es eine kurze Beschreibung des Checks und falls dieser nicht erfolgreich war eine Fehlermeldung und ein Hinweis wie man den Fehler möglicherweise beheben könnte.  
+Auf der rechten Seite sieht man Doughnutcharts die die gesamten Checkergebnisse des Repository abbilden und die Checkergebnisse sortiert nach dem jeweiligen Tag.
 ![](./Current_state_dialog2.PNG)
 ## Statistiken ansehen
 Wurde noch nicht implementiert
