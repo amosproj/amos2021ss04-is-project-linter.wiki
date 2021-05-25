@@ -1,6 +1,6 @@
-These are all possible checks.
+Alle verfügbaren Checks:
 
-Settings that are available by default: `enable`, `severity`
+Checks die Standardmäßig verfügar sind: `enable`, `severity`
 
 | CheckName                  |    Category     | Settings |
 | -------------------------- | :-------------: | -------: |
