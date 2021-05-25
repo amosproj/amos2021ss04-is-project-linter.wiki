@@ -1,4 +1,5 @@
 Willkommen bei Inner-Source Project Linter!
+Die Applikation ermöglicht es Nutzern, verschiedene Inner Source Repositories anzeigen und vergleichen zu lassen. Somit kann analysiert werden, ob es möglich ist, die Qualität des Projekts zu verbessern.
 
 ## Startseite
 Auf der Startseite werden alle analysierten Repositories angezeigt. In der oberen Suchleisten kann man nach Repository suchen und diese werden unterhalb der Tableiste angezeigt.  
