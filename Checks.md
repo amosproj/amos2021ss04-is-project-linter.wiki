@@ -1,17 +1,22 @@
 Alle verfügbaren Checks:
 
-Checks die Standardmäßig verfügar sind: `enable`, `severity`
+Einstellungen die Standardmäßig verfügar sind: `enable`, `severity`, `tag`
 
-| CheckName                  |    Category     | Settings |
-| -------------------------- | :-------------: | -------: |
-| checkReadmeExistence       |   file_checks   |        - |
-| checkContributingExistence |   file_checks   |        - |
-| checkMaintainersExistence  |   file_checks   |        - |
-| hasMergeRequestEnabled     | settings_checks |        - |
-| hasIssuesEnabled           | settings_checks |        - |
-| isPublic                   | settings_checks |        - |
-| gitlabWikiEnabled          | settings_checks |        - |
-| hasForkingEnabled          | settings_checks |        - |
-| guestRoleEnabled           |  roles_checks   |        - |
-| developerRoleEnabled       |  roles_checks   |        - |
-
+| CheckName                  | Category        | Description                                                                                          | Error Message                                                                  | Fix                                                                            |
+| -------------------------- | --------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ |
+| checkReadmeExistence       | file_checks     | Überprüft, ob eine README Datei existiert.                                                           | Keine README Datei gefunden!                                                   | Legen Sie eine README Datei in der Projektwurzel an.                           |
+| checkContributingExistence | file_checks     | Überprüft, ob eine CONTRIBUTING Datei existiert.                                                     | Keine CONTRIBUTING Datei gefunden!                                             | Legen Sie eine CONTRIBUTING Datei in der Projektwurzel an.                     |
+| checkMaintainersExistence  | file_checks     | Überprüft, ob eine MAINTAINERS Datei existiert.                                                      | Keine MAINTAINERS Datei gefunden!                                              | Legen Sie eine MAINTAINERS Datei in der Projektwurzel an.                      |
+| hasMergeRequestEnabled     | settings_checks | Überprüft, ob Merge Requests erlaubt sind.                                                           | Merge requests sind nicht erlaubt!                                             | Ändern Sie die Einstellungen des Repositories um Merge Requests zu erlauben.   |
+| hasIssuesEnabled           | settings_checks | Überprüft, ob Issues aktiviert sind.                                                                 | Issues sind nicht aktiviert!                                                   | Ändern Sie die Einstellungen des Repositories um Issues zu aktivieren.         |
+| isPublic                   | settings_checks | Überprüft, ob das Repository öffentlich ist.                                                         | Das Repository ist nicht öffentlich!                                           | Ändern Sie die Einstellungen des Repositories um es öffentlich zu machen.      |
+| gitlabWikiEnabled          | settings_checks | Überprüft, ob das Repository Wiki Pages nutzt.                                                       | Das Repository nutzt Wiki Pages!                                               | Ändern Sie die Einstellungen des Repositories um Wiki Pages zu deaktivieren.   |
+| hasForkingEnabled          | settings_checks | Überprüft, ob Forks erlaubt sind.                                                                    | Das Repository erlaubt keine Forks!                                            | Ändern Sie die Einstellungen des Repositories um Forks zu erlauben.            |
+| hasAvatar                  | settings_checks | Überprüft, ob das Repository ein Avatar (Bild) hat.                                                  | Das Repository hat keinen Avatar!                                              | Fügen Sie einen Avatar hinzu.                                                  |
+| hasDescription             | settings_checks | Überprüft, ob das Repository eine Beschreibung hat.                                                  | Das Repository hat keine Beschreibung!                                         | Fügen Sie eine Beschreibung hinzu.                                             |
+| hasSquashingEnabled        | settings_checks | Überprüft, ob squashing commits erlaubt ist                                                          | Squashing commits sind erlaubt                                                 | Ändern Sie die Einstellungen des Repositories um squash commits zu verbieten.  |
+| guestRoleEnabled           | roles_checks    | Überprüft, ob die Guest Rolle aktiviert ist.                                                         | Das Repository hat die Guest Rolle deaktiviert!                                | Ändern Sie die Einstellungen des Repositories um Guests zu erlauben.           |
+| developerRoleEnabled       | roles_checks    | Überprüft, ob die Developer Rolle aktiviert ist.                                                     | Das Repository hat die Developer Rolle deaktiviert!                            | Ändern Sie die Einstellugen des Repositories um Developers zu erlauben.        |
+| hasBadges                  | settings_checks | Überprüft, ob das Projekt 'Badges' verwendet.                                                        | Im Repository wurden keine Badges gefunden!                                    | Fügen Sie Badges für z. B. den Build status in den Projekteigenschaften hinzu. |
+| checkReadmeHasLinks        | file_checks     | Überprüft, ob in der Readme eine Verlinkung zu Confluence oder anderen Dokus eingetragen ist.        | Keine Verlinkung zu Confluence oder online.bk.datev.de/documentation gefunden! | Fügen Sie die benötigte Verlinkung in die Readme ein.                          |
+| checkNoContributingChain   | file_checks     | Überprüft, dass sich in der CONTRIBUTING-Datei keine links auf andere CONTRIBUTING-Dateien befinden. | Es wurde ein Link zu einer andere CONTRIBUTING.MD gefunden!                    | Entfernen Sie die Verlinkung zu der anderen CONTRIBUTING.MD.                   |
