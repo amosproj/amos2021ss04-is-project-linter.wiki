@@ -8,6 +8,7 @@ Umgebungsvariablen werden sowohl von Frontend als auch Backend verwendet.
 - `DB_NAME`: Postgres Datenbankname
 - `PORT`: Der Port, auf dem das System erreichbar sein wird (frontend UND api)
 - `GITLAB_ACCESS_TOKEN`: Authentifizierungstoken für die GitLab API
+- `ENVIRONMENT`: Umgebung - überlicherweise `staging` | `release`
  
 ## Beispiel `.env`-Datei
 ```env
