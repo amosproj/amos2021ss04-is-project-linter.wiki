@@ -1,13 +1,13 @@
 
 ## Umgebungsvariablen (Environment variables)
-Setzen Sie diese Umgebungsvariablen in einer .env datei in der projektwurzel.
+Setzen Sie diese Umgebungsvariablen in einer .env Datei in der Projektwurzel.
 Umgebungsvariablen werden sowohl von Frontend als auch Backend verwendet.
 
 - `DB_PASSWORD`: Postgres Passwort
-- `DB_USER`: Postgres username
-- `DB_NAME`: Postgres database name
-- `PORT`: Der Port auf dem das System erreichbar sein wird (frontend UND api)
-- `GITLAB_ACCESS_TOKEN`: Zugriffstoken für eine gitlab Instanz
+- `DB_USER`: Postgres Username
+- `DB_NAME`: Postgres Datenbankname
+- `PORT`: Der Port, auf dem das System erreichbar sein wird (frontend UND api)
+- `GITLAB_ACCESS_TOKEN`: Authentifizierungstoken für die GitLab API
  
 ## Beispiel `.env`-Datei
 ```env
