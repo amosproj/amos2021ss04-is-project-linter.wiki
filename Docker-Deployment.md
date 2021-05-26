@@ -1,7 +1,7 @@
 ## Abhängigkeiten
 Docker, Docker-Compose
 - Windows: Installieren Sie am besten [Docker Desktop](https://docs.docker.com/docker-for-windows/install/) (beinhaltet docker und docker-compose) 
-- Linux: Hier müssen Sie docker und docker-compose seperat installieren. Folgen Sie den jeweiligen Anweisungen für ihre Distribution: [Docker](https://docs.docker.com/engine/install/), [Docker-Compose](https://docs.docker.com/compose/install/).
+- Linux: Hier müssen Sie docker und docker-compose seperat installieren. Folgen Sie den jeweiligen Anweisungen für Ihre Distribution: [Docker](https://docs.docker.com/engine/install/), [Docker-Compose](https://docs.docker.com/compose/install/).
 
 
 ## Docker Images
