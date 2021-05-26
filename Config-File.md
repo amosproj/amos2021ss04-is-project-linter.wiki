@@ -3,6 +3,7 @@
 ## Settings
 * `scheduler`: CRON Ausdruck, der angibt, wie oft der scheduler ausgeführt werden soll. Format: `sec min h d m wochentag`
 * `gitLabHost`: Base Url der GitLab Instanz (z.B "https://gitlab.com")
+* `readMeLinks`: Array mit Links, die in der Readme vorkommen sollen
 
 ## Checks
 Jedes Check Objekt hat folgende Parameter:
