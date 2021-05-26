@@ -15,5 +15,6 @@ Wollen Sie jedoch selbst bauen, schauen Sie sich folgende Anleitungen an:
 
 Gesamte Software-Architektur starten:
 ```shell
+docker-compose pull # für die neuesten Images (optional)
 docker-compose --env-file .env up
 ```
