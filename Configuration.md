@@ -17,4 +17,5 @@ DB_USER=amos
 DB_NAME=AmosLinter
 PORT=3434
 GITLAB_ACCESS_TOKEN=viu43usvERrfv$
+ENVIRONMENT=staging
 ```
