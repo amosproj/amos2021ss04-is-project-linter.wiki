@@ -2,7 +2,7 @@
 
 ## Settings
 * `scheduler`: CRON Ausdruck, der angibt, wie oft der scheduler ausgeführt werden soll. Format: `sec min h d m wochentag` |
-  **ACHTUNG**: Der Prozess dauert 1-3 Sekunden pro Repository. Bei 2000 Projekte also etwa eine Stunde. Prozess also besser nicht öfter als alle 2 Stunden laufen lassen.
+  **ACHTUNG**: Der Prozess dauert 1-3 Sekunden pro Repository. Bei 2000 Projekten also etwa eine Stunde. Prozess also besser nicht öfter als alle 2 Stunden laufen lassen.
 * `gitLabHost`: Base Url der GitLab Instanz (z.B "https://gitlab.com")
 * `readMeLinks`: Array mit Links, die in der Readme vorkommen sollen
 
