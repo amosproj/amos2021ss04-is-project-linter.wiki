@@ -44,39 +44,39 @@ Die API ist prinzipiell unter `http://localhost/<PORT>/api` erreichtbar.
 #### ProjectSchema
 ```json
 {
-    "name": "Amos Testz",
-    "url": "https://gitlab.cs.fau.de/ib49uquh/amos-testz",
-    "gitlabProjectId": 13555,
-    "gitlabInstance": "https://gitlab.cs.fau.de",
-    "description": "",
-    "forkCount": 1,
-    "lastCommit": "2021-05-29T00:10:11.411+00:00",
-    "lintingResults": [],
-    "id": 1
+    "name": "Amos Test", // Der Name des Projekts
+    "url": "https://gitlab.domain.de/user/amos-test", // Die URL zum Repository
+    "gitlabProjectId": 4711, // Die Projekt-ID auf der GitLab Instanz
+    "gitlabInstance": "https://gitlab.domain.de", // Die URL der GitLab Instanz
+    "description": "", // Die Beschreibung des Projekts
+    "forkCount": 1, // Anzahl der Forks des Projekts
+    "lastCommit": "2021-05-29T00:10:11.411+00:00", // Zeitstempel der letzten Aktivität auf dem Projekt
+    "lintingResults": [], // Array von LintingResultSchemas
+    "id": 1 // Die ACIDIC-Interne ID
 }
 ```
 
 #### LintingResultSchema
 ```json
 {
-    "lintTime": "2021-06-01T20:18:22.811963",
-    "checkResults": [],
-    "id": 2
+    "lintTime": "2021-06-01T20:18:22.811963", // Zeitstempel, zu dem der Lint-Vorgang angestoßen wurde
+    "checkResults": [], // Array von CheckResultSchemas
+    "id": 2 // Die ACIDIC-Interne ID
 }
 ```
 
 #### CheckResultSchema
 ```json
 {
-    "checkName": "checkReadmeExistence",
-    "result": true,
-    "category": "file_checks",
-    "severity": "HIGH",
-    "description": "Überprüft, ob eine README Datei existiert.",
-    "message": "Keine README Datei gefunden!",
-    "fix": "Legen Sie eine README Datei in der Projektwurzel an.",
-    "tag": "Benutzerfreundlichkeit",
-    "priority": 100
+    "checkName": "checkReadmeExistence", // Name des Checks und der Methode, die die Überprüfung übernimmt
+    "result": true, // Das Ergebnis des Checks
+    "category": "file_checks", // Die Kategorie des Checks
+    "severity": "HIGH", // Wie wichtig der Check ist
+    "description": "Überprüft, ob eine README Datei existiert.", // Die Beschreibung des Checks
+    "message": "Keine README Datei gefunden!", // Fehlermeldung, die angezeigt werden soll, falls Check fehlgeschlagen ist
+    "fix": "Legen Sie eine README Datei in der Projektwurzel an.", // Vorgeschlagener Weg, den Fehlgeschlagenen Check zu beheben 
+    "tag": "Benutzerfreundlichkeit", // Tag, nach dem sortiert werden soll
+    "priority": 100 // Priorität, nach der sortiert werden soll
 }
 ```
 
