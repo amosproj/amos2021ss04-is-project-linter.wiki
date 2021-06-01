@@ -1,30 +1,45 @@
-Die API ist prinzipiell unter `localhost/<PORT>/api` erreichtbar.
+Die API ist prinzipiell unter `http://localhost/<PORT>/api` erreichtbar.
 
 ## GET - `/projects` - Übersicht aller Projekte
+* Body: nichts
+* Response: Json(List(ProjectSchema))
+
+## POST - `/projects` - Linted ein einzelnes Repo
+Body: url des zu lintenden Repos
+Response: 'ok' falls ok, HTTP Fehlercode sonst
+
+## GET - `/project/{Id}` - Ergebnisse für das Projekt mit der Id
+Hinweise: Es handelt sich bei der Id um eine interne Benennung der Datenbank, nicht die GitLab Project-Id.
+Body: nichts
+Response: Json(ProjectSchema)
+
+## GET - `project/{Id}/lastMonth` - Lint Ergebnisse des Letzten Monats für ein Projekt
+Body: nichts
+Response: Json(ProjectSchema)
+
+## GET - `/crawler` - aktuellen Crawler Status abfragen#
+Body: nichts
+Response: Json(CrawlerStatusSchema)
+
+## POST - `/crawler` - Crawler manuell anstoßen
+Body: nichts
+Response: 
 
 
 
 
-## Status abfragen
-Unter dem API-Endpoint `<host>/crawler/status` kann der aktuelle Status des Crawlers abgefragt werden. Aktuell wird dies als JSON-String im folgenden Format getan:
-
-```json
+# Schemas
+* CrawlerStatusSchema: ```json
 {
-    "status": "Linting the projects",
-    "lastError": null,
-    "errorTime": null,
-    "crawlerActive": true,
-    "size": 1024,
-    "lintingProgress": 128,
-    "lintingTime": null
+    "status": "Linting the projects", // Die letzte Errornachricht
+    "lastError": null, // Die Zeit, bei dem der letzte Fehler stattgefunden hat
+    "errorTime": null, // Zeigt an, ob der crawler gerade aktiv ist oder nicht
+    "crawlerActive": true, // Zeigt an, ob der crawler gerade aktiv ist oder nicht
+    "size": 1024, // Anzahl aller gefundenen Projekte
+    "lintingProgress": 128, // Anzahl bereits gelinteter Projekte
+    "lintingTime": null // Anzahl der Millisekunden, die während des letzen Crawlingvorgangs vergeangen sind
 }
 ```
 
-Dabei gilt:
-* `status`: Der aktuelle Status des Crawlers; entweder `Starting crawler and getting all Projects`, `Linting the projects` oder `Crawling process finished!`
-* `lastError`: Die letzte Errornachricht
-* `errorTime`: Die Zeit, bei dem der letzte Fehler stattgefunden hat
-* `crawlerActive`: Zeigt an, ob der crawler gerade aktiv ist oder nicht
-* `size`: Anzahl aller gefundenen Projekte
-* `lintingProgress`: Anzahl bereits gelinteter Projekte
-* `lintingTime`: Anzahl der Millisekunden, die während des letzen Crawlingvorgangs vergeangen sind
+
+
