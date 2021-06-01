@@ -1,30 +1,29 @@
 Die API ist prinzipiell unter `http://localhost/<PORT>/api` erreichtbar.
 
-## GET - `/projects` - Übersicht aller Projekte
+### GET - `/projects` - Übersicht aller Projekte
 * Body: nichts
 * Response: Json(List(ProjectSchema))
 
-## POST - `/projects` - Linted ein einzelnes Repo
-Body: url des zu lintenden Repos
-Response: 'ok' falls ok, HTTP Fehlercode sonst
+### POST - `/projects` - Linted ein einzelnes Repo
+* Body: url des zu lintenden Repos
+* Response: 'ok' falls ok, HTTP Fehlercode sonst
 
-## GET - `/project/{Id}` - Ergebnisse für das Projekt mit der Id
-Hinweise: Es handelt sich bei der Id um eine interne Benennung der Datenbank, nicht die GitLab Project-Id.
-Body: nichts
-Response: Json(ProjectSchema)
+### GET - `/project/{Id}` - Ergebnisse für das Projekt mit der Id
+* Hinweis: Es handelt sich bei der Id um eine interne Benennung der Datenbank, nicht die GitLab Project-Id.
+* Body: nichts
+* Response: Json(ProjectSchema)
 
-## GET - `project/{Id}/lastMonth` - Lint Ergebnisse des Letzten Monats für ein Projekt
-Body: nichts
-Response: Json(ProjectSchema)
+### GET - `project/{Id}/lastMonth` - Lint Ergebnisse des Letzten Monats für ein Projekt
+* Body: nichts
+* Response: Json(ProjectSchema)
 
-## GET - `/crawler` - aktuellen Crawler Status abfragen#
-Body: nichts
-Response: Json(CrawlerStatusSchema)
+### GET - `/crawler` - aktuellen Crawler Status abfragen#
+* Body: nichts
+* Response: Json(CrawlerStatusSchema)
 
-## POST - `/crawler` - Crawler manuell anstoßen
-Body: nichts
-Response: 
-
+### POST - `/crawler` - Crawler manuell anstoßen
+* Body: nichts
+* Response: nichts
 
 
 
