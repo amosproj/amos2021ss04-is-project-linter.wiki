@@ -1,3 +1,10 @@
+Die API ist prinzipiell unter `localhost/<PORT>/api` erreichtbar.
+
+## GET - `/projects` - Übersicht aller Projekte
+
+
+
+
 ## Status abfragen
 Unter dem API-Endpoint `<host>/crawler/status` kann der aktuelle Status des Crawlers abgefragt werden. Aktuell wird dies als JSON-String im folgenden Format getan:
 
