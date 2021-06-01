@@ -17,7 +17,7 @@ Die API ist prinzipiell unter `http://localhost/<PORT>/api` erreichtbar.
 * Body: nichts
 * Response: Json(ProjectSchema)
 
-### GET - `/crawler` - aktuellen Crawler Status abfragen#
+### GET - `/crawler` - aktuellen Crawler Status abfragen
 * Body: nichts
 * Response: Json(CrawlerStatusSchema)
 
