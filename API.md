@@ -41,5 +41,22 @@ Die API ist prinzipiell unter `http://localhost/<PORT>/api` erreichtbar.
 }
 ```
 
+#### ProjectSchema
+```json
+TODO
+```
+
+#### LintingResultSchema
+```json
+TODO
+```
+
+#### CheckResultSchema
+```json
+TODO
+```
+
+
+
 
 
