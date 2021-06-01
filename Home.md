@@ -1,9 +1,12 @@
 Willkommen in Der Amos-Linter Wiki!
 
-##### Installation
-1. Einstellungen 
-2. Konfigurieren
-3. Deployen
+### Technische Details
+1. [Architektur](./Architektur.md)
 
-##### Nutzung
-1. Übersicht
+### Installation
+1. [Einstellungen](./Config-File.md)
+2. [Konfigurieren](./Konfiguration.md)
+3. [Deployen](./Docker-Deployment.md)
+
+### Nutzung
+1. [Übersicht](./Nutzung.md)
