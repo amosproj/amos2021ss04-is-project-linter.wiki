@@ -29,7 +29,7 @@ Die API ist prinzipiell unter `http://localhost/<PORT>/api` erreichtbar.
 
 # Schemas
 #### CrawlerStatusSchema
-```json
+```jsonc
 {
     "status": "Linting the projects", // Die letzte Errornachricht
     "lastError": null, // Die Zeit, bei dem der letzte Fehler stattgefunden hat
@@ -42,7 +42,7 @@ Die API ist prinzipiell unter `http://localhost/<PORT>/api` erreichtbar.
 ```
 
 #### ProjectSchema
-```json
+```jsonc
 {
     "name": "Amos Test", // Der Name des Projekts
     "url": "https://gitlab.domain.de/user/amos-test", // Die URL zum Repository
@@ -57,7 +57,7 @@ Die API ist prinzipiell unter `http://localhost/<PORT>/api` erreichtbar.
 ```
 
 #### LintingResultSchema
-```json
+```jsonc
 {
     "lintTime": "2021-06-01T20:18:22.811963", // Zeitstempel, zu dem der Lint-Vorgang angestoßen wurde
     "checkResults": [], // Array von CheckResultSchemas
@@ -66,7 +66,7 @@ Die API ist prinzipiell unter `http://localhost/<PORT>/api` erreichtbar.
 ```
 
 #### CheckResultSchema
-```json
+```jsonc
 {
     "checkName": "checkReadmeExistence", // Name des Checks und der Methode, die die Überprüfung übernimmt
     "result": true, // Das Ergebnis des Checks
