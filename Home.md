@@ -11,4 +11,4 @@ Willkommen in Der Amos-Linter Wiki!
 
 ### Nutzung
 1. [Übersicht](Nutzung)
-2. [Crawler API](Crawler-Status)
+2. [Rest API](API)
