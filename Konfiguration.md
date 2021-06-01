@@ -22,7 +22,7 @@ ENVIRONMENT=staging
 
 ## Zugriff
 Folgende Endpoints sind nun erreichbar:
-* FrontEnd: http://localhost:<PORT>/*
-* BackEnd/API: http://localhost:<PORT>/api/*
+* FrontEnd Website: `http://localhost:<PORT>/*`
+* BackEnd Rest-API: `http://localhost:<PORT>/api/*`
 
 Die Api Endpoints finden sie [hier](API)
