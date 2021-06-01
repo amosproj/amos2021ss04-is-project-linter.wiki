@@ -28,7 +28,8 @@ Die API ist prinzipiell unter `http://localhost/<PORT>/api` erreichtbar.
 
 
 # Schemas
-* CrawlerStatusSchema: ```json
+#### CrawlerStatusSchema
+```json
 {
     "status": "Linting the projects", // Die letzte Errornachricht
     "lastError": null, // Die Zeit, bei dem der letzte Fehler stattgefunden hat
