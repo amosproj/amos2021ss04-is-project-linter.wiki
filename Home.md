@@ -1,7 +1,7 @@
 Willkommen in Der Amos-Linter Wiki!
 
 ### Technische Details
-1. [Architektur](./Architektur.md)
+1. [Architektur](Architektur)
 
 ### Installation
 1. [Einstellungen](./Config-File.md)
