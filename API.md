@@ -23,9 +23,9 @@ Die API ist prinzipiell unter `http://localhost/<PORT>/api` erreichtbar.
 
 ### POST - `/crawler` - Crawler manuell anstoßen
 * Body: nichts
-* Response: nichts
-
-
+* Response: 
+  * `Http:OK` falls crawler gestartet wurde
+  * `Http:Too_Many_Requests` falls crawler bereits aktiv war, bevor der Aufruf ankam
 
 # Schemas
 #### CrawlerStatusSchema
