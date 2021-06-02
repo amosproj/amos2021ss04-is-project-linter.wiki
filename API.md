@@ -13,7 +13,7 @@ Die API ist prinzipiell unter `http://localhost/<PORT>/api` erreichtbar.
 * Body: nichts
 * Response: Json(ProjectSchema)
 
-### GET - `project/{Id}/lastMonth` - Lint Ergebnisse des Letzten Monats für ein Projekt
+### GET - `/project/{Id}/lastMonth` - Lint Ergebnisse des Letzten Monats für ein Projekt
 * Body: nichts
 * Response: Json(ProjectSchema)
 
