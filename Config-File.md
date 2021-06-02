@@ -1,10 +1,16 @@
 **Einstellungsdatei**. Befindet sich momentan in `server/src/main/resources/checks.json`
 
 ## Settings
-* `scheduler`: CRON Ausdruck, der angibt, wie oft der scheduler ausgeführt werden soll. Format: `sec min h d m wochentag` |
-  **ACHTUNG**: Der Prozess dauert 1-3 Sekunden pro Repository. Bei 2000 Projekten also etwa eine Stunde. Prozess also besser nicht öfter als alle 2 Stunden laufen lassen.
 * `gitLabHost`: Base Url der GitLab Instanz (z.B "https://gitlab.com")
 * `readMeLinks`: Array mit Links, die in der Readme vorkommen sollen
+* `crawler`: Alle Settings, die mit dem Crawler zusammen hängen, sind hier zu finden
+  * `scheduler`: CRON Ausdruck, der angibt, wie oft der scheduler ausgeführt werden soll. Format: `sec min h d m wochentag` |
+  **ACHTUNG**: Der Prozess dauert 1-3 Sekunden pro Repository. Bei 2000 Projekten also etwa eine Stunde. Prozess also besser nicht öfter als alle 2 Stunden laufen lassen.
+  * `status`: Die Statusmeldungen des Crawlers
+    * `init`: Der Status, der während des Initialisierens (also holen der Projekte) angezeigt wird
+    * `active`: Der Status, der angezeigt wird, während der Crawler läuft
+    * `inactive`: Der Status, der angezeigt wird, wenn der Crawlingprozess abgeschlossen wurde
+  * `maxProjects`: Die Maximale Anzahl der Projekte, die beim Crawlingprozess gelintet werden sollen. Leer lassen für 2,147,483,647.
 
 ## Checks
 Jedes Check Objekt hat folgende Parameter:
@@ -21,12 +27,20 @@ Jedes Check Objekt hat folgende Parameter:
 ```json
 {
   "settings": {
-    "scheduler": "0 0 0 * * ?",
-    "gitLabHost": "https://gitlab.cs.fau.de",
+    "gitLabHost": "https://gitlab.domain.de",
     "readMeLinks": [
       "https://this.website.com/doesntexist",
       "https://that.doesnt.either"
-    ]
+    ],
+    "crawler": {
+      "scheduler": "0 0 0 * * ?",
+      "status": {
+        "init": "GitLab API wird angefragt",
+        "active": "Crawler läuft",
+        "inactive": "Crawler ist inaktiv"
+      },
+      "maxProjects": 10
+    }
   },
   "checks": {
     "checkReadmeExistence": {
@@ -36,7 +50,8 @@ Jedes Check Objekt hat folgende Parameter:
       "description": "Überprüft, ob eine README Datei existiert.",
       "message": "Keine README Datei gefunden!",
       "fix": "Legen Sie eine README Datei in der Projektwurzel an.",
-      "tag": "Benutzerfreundlichkeit"
+      "tag": "Benutzerfreundlichkeit",
+      "priority": 100
     },
     "checkContributingExistence": {
       "category": "file_checks",
@@ -45,8 +60,8 @@ Jedes Check Objekt hat folgende Parameter:
       "description": "Überprüft, ob eine CONTRIBUTING Datei existiert.",
       "message": "Keine CONTRIBUTING Datei gefunden!",
       "fix": "Legen Sie eine CONTRIBUTING Datei in der Projektwurzel an.",
-      "tag": "Benutzerfreundlichkeit"
-    },
-  }
+      "tag": "Benutzerfreundlichkeit",
+      "priority": 100
+    }
 }
 ```
