@@ -10,7 +10,7 @@
     * `init`: Der Status, der während des Initialisierens (also holen der Projekte) angezeigt wird
     * `active`: Der Status, der angezeigt wird, während der Crawler läuft
     * `inactive`: Der Status, der angezeigt wird, wenn der Crawlingprozess abgeschlossen wurde
-  * `maxProjects`: Die Maximale Anzahl der Projekte, die beim Crawlingprozess gelintet werden sollen. Leer lassen für 2,147,483,647.
+  * `maxProjects`: Die Maximale Anzahl der Projekte, die beim Crawlingprozess gelintet werden sollen.
 
 ## Checks
 Jedes Check Objekt hat folgende Parameter:
