@@ -1,4 +1,4 @@
-Die API ist prinzipiell unter `http://localhost/<PORT>/api` erreichtbar.
+Die API ist prinzipiell unter `http://<HOST>/<PORT>/api` erreichtbar.
 
 ### GET - `/projects` - Übersicht aller Projekte
 * Body: nichts
@@ -26,6 +26,12 @@ Die API ist prinzipiell unter `http://localhost/<PORT>/api` erreichtbar.
 * Response: 
   * `Http:OK` falls crawler gestartet wurde
   * `Http:Too_Many_Requests` falls crawler bereits aktiv war, bevor der Aufruf ankam
+
+### GET - `/export/csv` - Exportiert Ergebnisse Als CSV-Datei
+* Body: nichts
+* Query: start, end <-- TODO
+* Response: Eine CSV Datei, direkt zum Download, also am besten per `<a download href="http://<HOST>/<PORT>/api/export/scv">download</a>` einbetten
+
 
 # Schemas
 #### CrawlerStatusSchema
