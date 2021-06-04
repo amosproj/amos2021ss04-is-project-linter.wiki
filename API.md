@@ -37,13 +37,13 @@ Die API ist prinzipiell unter `http://<HOST>/<PORT>/api` erreichtbar.
 #### CrawlerStatusSchema
 ```jsonc
 {
-    "status": "Linting the projects", // Die letzte Errornachricht
-    "lastError": null, // Die Zeit, bei dem der letzte Fehler stattgefunden hat
-    "errorTime": null, // Zeigt an, ob der crawler gerade aktiv ist oder nicht
+    "status": "Linting the projects", // Der aktuelle Status des Crawlers
+    "lastError": "", // Die letzte Errornachricht
+    "errorTime": null, // Die Zeit, bei dem der letzte Fehler stattgefunden hat
     "crawlerActive": true, // Zeigt an, ob der crawler gerade aktiv ist oder nicht
     "size": 1024, // Anzahl aller gefundenen Projekte
     "lintingProgress": 128, // Anzahl bereits gelinteter Projekte
-    "lintingTime": null // Anzahl der Millisekunden, die während des letzen Crawlingvorgangs vergeangen sind
+    "lintingTime": 0 // Anzahl der Sekunden, die während des letzen Crawlingvorgangs vergeangen sind
 }
 ```
 
