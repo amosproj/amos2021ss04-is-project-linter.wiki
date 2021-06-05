@@ -18,3 +18,10 @@ Gesamte Software-Architektur starten:
 docker-compose pull # für die neuesten Images (optional)
 docker-compose --env-file .env up
 ```
+
+## Zugriff
+Folgende Endpoints sind nun erreichbar:
+* FrontEnd Website: `http://localhost:<PORT>/*`
+* BackEnd Rest-API: `http://localhost:<PORT>/api/*`
+
+Die Api Endpoints finden sie [hier](API)
