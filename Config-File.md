@@ -14,7 +14,7 @@
 
 ## Checks
 Jedes Check Objekt hat folgende Parameter:
-* `name`: Name des Checks
+* `name`: Name des Checks (als Key)
 * `enabled`: Soll der Check ausgeführt werden?
 * `severity`: Wie schwerwiegend ist der Check (HIGH | MEDIUM | LOW)
 * `category`: interne Kategorie, die nur für die Ausführung relevant ist
