@@ -5,9 +5,10 @@ Willkommen in Der Amos-Linter Wiki!
 2. [Übersicht an Checks](Checks)
 
 ### Installation
-1. [Einstellungen](Config-File)
-2. [Konfigurieren](Konfiguration)
-3. [Deployen](Docker-Deployment)
+1. Repo klonen
+2. [Einstellungen](Config-File)
+3. [Konfigurieren](Konfiguration)
+4. [Deployen](Docker-Deployment)
 
 ### Nutzung
 1. [Übersicht](Nutzung)
