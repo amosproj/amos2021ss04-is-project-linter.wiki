@@ -1,7 +1,7 @@
 
 ## Softwarearchitektur
 
-Die Software hat eine erweiterbare Plugin-Architektur. Sie ist implementiert durch:
+Die Full-Stack Architektur der Software ist implementiert durch:
 * Spring Boot im backend
 * Angular im Frontend
 * PostgreSQL als Datenbank
