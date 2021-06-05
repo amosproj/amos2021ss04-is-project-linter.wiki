@@ -21,10 +21,3 @@ GITLAB_ACCESS_TOKEN=viu43usvERrfv$
 ENVIRONMENT=staging
 HOST=localhost
 ```
-
-## Zugriff
-Folgende Endpoints sind nun erreichbar:
-* FrontEnd Website: `http://localhost:<PORT>/*`
-* BackEnd Rest-API: `http://localhost:<PORT>/api/*`
-
-Die Api Endpoints finden sie [hier](API)
