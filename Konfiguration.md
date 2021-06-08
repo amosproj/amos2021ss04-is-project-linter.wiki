@@ -9,7 +9,7 @@ Umgebungsvariablen werden sowohl von Frontend als auch Backend verwendet.
 - `PORT`: Der Port, auf dem das System erreichbar sein wird (frontend UND api) | **ACHTUNG** momentan funktioniert nur 6969 als Port
 - `GITLAB_ACCESS_TOKEN`: Authentifizierungstoken für die GitLab API
 - `ENVIRONMENT`: Umgebung - überlicherweise `staging` oder `stable`
-- `HOST`: Hostname auf dem das System laufen soll
+- `HOST`: Hostname/Domain auf dem das System laufen soll
  
 ## Beispiel `.env`-Datei
 ```env
